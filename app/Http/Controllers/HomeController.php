@@ -29,9 +29,7 @@ class HomeController extends Controller
             'message' => 'required|string'
         ]);
 
-        // Di sini Anda bisa menyimpan ke database atau kirim email
-        // Untuk contoh sederhana, kita hanya redirect dengan pesan sukses
-        
+        // Di sini Anda bisa menyimpan ke database atau kirim email        
         return redirect()->route('contact')->with('success', 'Pesan Anda telah terkirim!');
     }
 }
